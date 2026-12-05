@@ -18,12 +18,8 @@ Vantura's product vision, target users, and non-negotiable design principles liv
 
 ## Working mode: grill first, Pstack as the quality bar
 
-- **New work starts with Matt Pocock's grill-first flow** (user-level skills in `~/.claude/skills/`): `grill-with-docs` or `grill-me`, then `to-spec`, then `to-tickets`, then implement with `tdd` at the agreed seams, then `code-review`.
-- **Pstack's poteto-mode principles are the build-quality bar** during implementation and review. In Claude Code it's `/pstack:poteto-mode` (install with `/plugin marketplace add cursor/plugins`, then `/plugin install pstack@cursor-plugins`); in Cursor it's `/poteto-mode`.
-- **This section overrides Pstack's defaults. Where Pstack disagrees, this section wins:**
-  - Ask before any irreversible work.
-  - Don't update tickets/issues or post to chat without asking.
-  - Don't land PRs alone: no merging, no arming auto-merge. Pstack's Shipping and Autopilot playbooks don't apply here.
+Shared across Okky's repos, so it lives in the home repo: `~/Developer/home/docs/working-mode.md` (the grill-first flow, Pstack as the build-quality bar, and the rules that override Pstack). Read it before starting new work.
+
 - Pstack doesn't loosen the rules elsewhere in this file: **No assumptions** (above) and **Don't stack PRs** (*Working rules learned the hard way*) still apply as written.
 
 ## Commands
