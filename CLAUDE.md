@@ -16,11 +16,9 @@ Vantura's product vision, target users, and non-negotiable design principles liv
 - **No assumptions.** Every calculation and conditional must be based on an explicitly-defined rule. If the correct behavior for a case isn't known, don't guess — ask, or make the feature decline to run for that case rather than produce an unverified answer.
 - **Markdown edits: only the glossary and ADRs need confirmation.** Edits to `GLOSSARY.md` and ADRs (`docs/adr/`) need explicit confirmation first, even when a skill says to update them inline (see `docs/agents/domain.md`). All other markdown, this file included, can be edited directly. Either way, when the correct content isn't derivable from code — product intent, calculation edge cases, UX judgment — ask rather than inferring it.
 
-## Working mode: grill first, Pstack as the quality bar
+## Working mode: grill first
 
-Shared across Okky's repos, so it lives in the home repo: `~/Developer/home/docs/working-mode.md` (the grill-first flow, Pstack as the build-quality bar, and the rules that override Pstack). Read it before starting new work.
-
-- Pstack doesn't loosen the rules elsewhere in this file: **No assumptions** (above) and **Don't stack PRs** (*Working rules learned the hard way*) still apply as written.
+Shared across Okky's repos, so it lives in the home repo: `~/Developer/home/docs/working-mode.md` (Matt Pocock's grill-first flow, and the rules that override any skill's defaults). Read it before starting new work.
 
 ## Commands
 
